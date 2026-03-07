@@ -19,7 +19,7 @@
 
 .slide{
     width:100%;
-    animation: slide 10s infinite;
+    animation: slide 15s infinite forwards 5s;
 
 }
 
@@ -35,14 +35,18 @@
     }
     25%{
         transform: translateX(-100%);
+
     }
     50%{
         transform: translateX(-200%);
+
     }
     75%{
         transform: translateX(-300%);
+
     }
     100%{
         transform: translateX(0);
+
     }
 }
